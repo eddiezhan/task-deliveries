@@ -21,5 +21,3 @@ The example uses fictional addresses, transaction hashes and node responses. Fou
 ## Scope
 
 The tool checks only hashes you provide, up to 100 unique hashes per run. It handles native USDC on Base mainnet and does not compute fees, wallet balance, or net profit. No personal accounts, customer CSVs, or wallet keys are included in the bundle.
-
-Developer tool directory: [DevTool.io](https://devtool.io).
