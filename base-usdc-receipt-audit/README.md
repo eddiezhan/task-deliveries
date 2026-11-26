@@ -8,6 +8,12 @@ If a payout CSV says “paid,” check whether the transaction reached your Base
 
 I tested it against two real paid rows from the same task platform. Both rows listed 0.01 USDC and both transactions were final. The addresses differed, so the report credited only the 0.01 USDC sent to the selected address.
 
+## Try the example before buying
+
+The example uses fictional addresses, transaction hashes and node responses. Four CSV rows produce three transaction results: one shared hash enters the total once, the second transaction went to a different address, and the third has not reached both nodes' finalized heights. Total finalized receipt: **0.010000 USDC**.
+
+[Example CSV](sample-input.csv) · [Audit JSON output](sample-report.json)
+
 ## Download
 
 **2 USDC on Base.** This checkout link is scheduled to expire on December 10, 2026 UTC. Payaion unlocks the ZIP after payment. [Open the paid download](https://payaion.com/d/edHp1Ptg7enx)

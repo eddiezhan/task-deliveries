@@ -1,0 +1,98 @@
+{
+  "network": "Base mainnet",
+  "recipient": "0x2121212121212121212121212121212121212121",
+  "token_contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "total_finalized_usdc": "0.010000",
+  "transactions": [
+    {
+      "tx": "0x1111111111111111111111111111111111111111111111111111111111111111",
+      "item_ids": [
+        "sample-A",
+        "sample-A-copy"
+      ],
+      "expected_atoms": null,
+      "source_rows": 2,
+      "status": "finalized",
+      "amount_atoms": 10000,
+      "comparison": "shared_transaction",
+      "providers": {
+        "https://mainnet.base.org": {
+          "block": 10,
+          "block_hash": "0xabababababababababababababababababababababababababababababababab",
+          "receipt_status": 1,
+          "matching_transfers": [
+            10000
+          ],
+          "finalized_height": 20
+        },
+        "https://base-rpc.publicnode.com": {
+          "block": 10,
+          "block_hash": "0xabababababababababababababababababababababababababababababababab",
+          "receipt_status": 1,
+          "matching_transfers": [
+            10000
+          ],
+          "finalized_height": 20
+        }
+      }
+    },
+    {
+      "tx": "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "item_ids": [
+        "sample-B"
+      ],
+      "expected_atoms": 10000,
+      "source_rows": 1,
+      "status": "no_transfer",
+      "amount_atoms": 0,
+      "comparison": "not_applicable",
+      "providers": {
+        "https://mainnet.base.org": {
+          "block": 10,
+          "block_hash": "0xabababababababababababababababababababababababababababababababab",
+          "receipt_status": 1,
+          "matching_transfers": [],
+          "finalized_height": 20
+        },
+        "https://base-rpc.publicnode.com": {
+          "block": 10,
+          "block_hash": "0xabababababababababababababababababababababababababababababababab",
+          "receipt_status": 1,
+          "matching_transfers": [],
+          "finalized_height": 20
+        }
+      }
+    },
+    {
+      "tx": "0x3333333333333333333333333333333333333333333333333333333333333333",
+      "item_ids": [
+        "sample-C"
+      ],
+      "expected_atoms": 10000,
+      "source_rows": 1,
+      "status": "unfinalized",
+      "amount_atoms": 0,
+      "comparison": "not_applicable",
+      "providers": {
+        "https://mainnet.base.org": {
+          "block": 10,
+          "block_hash": "0xabababababababababababababababababababababababababababababababab",
+          "receipt_status": 1,
+          "matching_transfers": [
+            10000
+          ],
+          "finalized_height": 20
+        },
+        "https://base-rpc.publicnode.com": {
+          "block": 10,
+          "block_hash": "0xabababababababababababababababababababababababababababababababab",
+          "receipt_status": 1,
+          "matching_transfers": [
+            10000
+          ],
+          "finalized_height": 9
+        }
+      }
+    }
+  ]
+}
