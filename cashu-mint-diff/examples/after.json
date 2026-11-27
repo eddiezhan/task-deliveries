@@ -1,0 +1,19 @@
+{
+  "info": {
+    "time": 1795737660,
+    "nuts": {
+      "4": {"disabled": false, "methods": [
+        {"method": "bolt11", "unit": "sat", "min_amount": 1, "max_amount": 5000}
+      ]},
+      "5": {"disabled": true, "methods": [
+        {"method": "bolt11", "unit": "sat", "min_amount": 1}
+      ]}
+    }
+  },
+  "keysets": {
+    "keysets": [
+      {"id": "0000000000000001", "unit": "sat", "active": false},
+      {"id": "0000000000000002", "unit": "sat", "active": true, "input_fee_ppk": 100}
+    ]
+  }
+}

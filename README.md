@@ -5,3 +5,4 @@ Original reports and unmodified screenshots for individually scoped public techn
 ## Tools
 
 - [Base USDC Receipt Audit](base-usdc-receipt-audit/) checks payout CSV rows against two Base nodes and counts each finalized transaction once.
+- [Cashu Mint Diff](cashu-mint-diff/) compares a Cashu mint’s public settings and keysets across releases.
