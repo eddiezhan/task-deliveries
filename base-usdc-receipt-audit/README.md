@@ -14,6 +14,8 @@ The example uses fictional addresses, transaction hashes and node responses. Fou
 
 [Example CSV](sample-input.csv) · [Audit JSON output](sample-report.json)
 
+![Synthetic example showing one finalized receipt, one unrelated transfer, and one unfinalized receipt](sample-preview.png)
+
 ## Download
 
 **2 USDC on Base.** This checkout link is scheduled to expire on December 10, 2026 UTC. Payaion unlocks the ZIP after payment. [Open the paid download](https://payaion.com/d/edHp1Ptg7enx)
