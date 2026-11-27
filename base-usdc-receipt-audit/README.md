@@ -20,6 +20,8 @@ The example uses fictional addresses, transaction hashes and node responses. Fou
 
 **2 USDC on Base.** This checkout link is scheduled to expire on December 10, 2026 UTC. Payaion unlocks the ZIP after payment. [Open the paid download](https://payaion.com/d/edHp1Ptg7enx)
 
+[ToolsRadar's editorial listing](https://lordorange.top/tool/base-usdc-receipt-audit/) covers the price, supported inputs and scope.
+
 ## Scope
 
 The tool checks only hashes you provide, up to 100 unique hashes per run. It handles native USDC on Base mainnet and does not compute fees, wallet balance, or net profit. No personal accounts, customer CSVs, or wallet keys are included in the bundle.
