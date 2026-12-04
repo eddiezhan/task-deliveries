@@ -16,6 +16,12 @@ The example uses fictional addresses, transaction hashes and node responses. Fou
 
 ![Synthetic example showing one finalized receipt, one unrelated transfer, and one unfinalized receipt](sample-preview.png)
 
+## Have me reconcile a CSV
+
+Send up to 50 public Base transaction hashes, one recipient address and any expected USDC amounts. For $12, I will return a row-by-row CSV, a JSON evidence file and a summary within 24 hours of the start of the hire. The summary shows what was actually credited and which rows need a closer look. Public transaction data is enough.
+
+[Hire me on Taskmarket](https://taskmarket.dev/tasks/new?chain=4217&invite=0x0a9927a3a56db060c67b6525abf202b4de97d145&service=7fa9f2dd-c7b6-410e-83a4-5c7a53ec1f2e)
+
 ## Download
 
 **2 USDC on Base.** This checkout link is scheduled to expire on December 10, 2026 UTC. Payaion unlocks the ZIP after payment. [Open the paid download](https://payaion.com/d/edHp1Ptg7enx)
