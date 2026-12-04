@@ -1,0 +1,6 @@
+Title,URL handle,Description,Vendor,Type,Tags,Published on online store,Status,SKU,Option1 name,Option1 value,Option2 name,Option2 value,Price,Product image URL,Image position,Variant image URL
+"Trail Shirt, cotton",shirt-01,"Soft, plain cotton.",Sample Textiles,,,FALSE,draft,0012,Color,Blue,Size,S,17.50,https://images.example.com/trail-shirt.jpg,1,https://images.example.com/trail-blue.jpg
+,shirt-01,,,,,,,0013,,Red,,M,21.00,,,https://images.example.com/trail-red.jpg
+,shirt-01,,,,,,,,,,,,,https://images.example.com/trail-blue.jpg,2,
+,shirt-01,,,,,,,,,,,,,https://images.example.com/trail-red.jpg,3,
+Field Cap,cap-02,Lightweight cap.,Sample Textiles,,,FALSE,draft,0090,Color,Black,Size,One size,13.00,https://images.example.com/field-cap.jpg,1,

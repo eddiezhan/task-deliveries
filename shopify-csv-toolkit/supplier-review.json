@@ -1,0 +1,104 @@
+{
+  "mode": "catalog_checked",
+  "store_currency": "USD",
+  "csv": "shopify-drafts.csv",
+  "warnings": [],
+  "manual_import_review": "Review Shopify's import preview and leave Overwrite products with matching handles unchecked. Check the current catalog, prices, variants and images.",
+  "counts": {
+    "source_rows": 6,
+    "products": 4,
+    "validated_products": 2,
+    "withheld_products": 2,
+    "unassigned_rows": 0,
+    "exported_products": 2,
+    "exported_variants": 3,
+    "exported_additional_image_rows": 2
+  },
+  "validated_products": [
+    {
+      "product_key": "shirt-01",
+      "source_rows": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "variant_count": 2,
+      "handle": "shirt-01",
+      "output_rows": [
+        2,
+        5
+      ]
+    },
+    {
+      "product_key": "cap-02",
+      "source_rows": [
+        [
+          4,
+          4
+        ]
+      ],
+      "variant_count": 1,
+      "handle": "cap-02",
+      "output_rows": [
+        6,
+        6
+      ]
+    }
+  ],
+  "withheld_products": [
+    {
+      "product_key": "sock-03",
+      "source_rows": [
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "variant_count": 2,
+      "issues": [
+        {
+          "code": "missing_option_value",
+          "source_rows": [
+            [
+              6,
+              6
+            ]
+          ],
+          "field": "Size"
+        }
+      ]
+    },
+    {
+      "product_key": "tote-04",
+      "source_rows": [
+        [
+          7,
+          7
+        ]
+      ],
+      "variant_count": 1,
+      "issues": [
+        {
+          "code": "existing_sku_collision",
+          "source_rows": [
+            [
+              7,
+              7
+            ]
+          ],
+          "field": "sku"
+        }
+      ]
+    }
+  ],
+  "unassigned_rows": []
+}

@@ -1,0 +1,7 @@
+Name,Financial Status,Currency,Total,Payment Method,Refunded Amount,Created at,Lineitem name
+#100,partially_refunded,USD,100.00,Shopify Payments,20.00,2026-11-01 08:00:00 -0500,Synthetic item A
+#100,,,,,,,"Synthetic item B, same order"
+WEB-101,paid,USD,42.00,shopify_payments,0.00,2026-11-01 09:00:00 -0500,Synthetic item C
+#102,paid,USD,15.00,Shopify Payments,0.00,2026-10-01 08:00:00 -0500,Synthetic item D
+#103,paid,USD,20.00,Shopify Payments + gift_card,0.00,2026-11-01 10:00:00 -0500,Synthetic item E
+#104,paid,USD,25.00,Shopify Payments,0.00,2026-11-01 11:00:00 -0500,Synthetic item F

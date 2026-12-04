@@ -1,0 +1,8 @@
+Transaction Date,Type,Order,Payout Status,Payout Date,Amount,Fee,Net,Currency,Presentment Currency
+2026-11-01 08:00:00 -0500,charge,100,paid,2026-11-03,100.00,3.20,96.80,USD,USD
+2026-11-02 08:00:00 -0500,refund,100,pending,,-20.00,-0.30,-19.70,USD,USD
+2026-11-01 09:00:00 -0500,charge,WEB-101,paid,2026-11-03,42.00,1.50,40.50,USD,USD
+2026-11-01 10:00:00 -0500,charge,103,paid,2026-11-03,20.00,1.00,19.00,USD,USD
+2026-11-01 11:00:00 -0500,charge,104,paid,2026-11-03,25.00,1.00,24.00,USD,CAD
+2026-11-02 11:00:00 -0500,adjustment,,paid,2026-11-03,-2.00,0.00,-2.00,USD,
+2026-11-02 12:00:00 -0500,charge,999,pending,,10.00,0.60,9.40,USD,USD

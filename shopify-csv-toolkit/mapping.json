@@ -1,0 +1,24 @@
+{
+  "store_currency": "USD",
+  "columns": {
+    "product_key": "Supplier ID",
+    "title": "Product Title",
+    "sku": "Supplier SKU",
+    "selling_price": "Approved Retail",
+    "currency": "Currency",
+    "vendor": "Brand",
+    "description": "Description",
+    "product_image": "Product Image",
+    "variant_image": "Variant Image"
+  },
+  "options": [
+    {
+      "name": "Color",
+      "column": "Color"
+    },
+    {
+      "name": "Size",
+      "column": "Size"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Supplier ID,Product Title,Supplier SKU,Approved Retail,Currency,Brand,Description,Product Image,Variant Image,Color,Size
+shirt-01,"Trail Shirt, cotton",0012,17.50,USD,Sample Textiles,"Soft, plain cotton.",https://images.example.com/trail-shirt.jpg,https://images.example.com/trail-blue.jpg,Blue,S
+shirt-01,,0013,21.00,USD,,,,https://images.example.com/trail-red.jpg,Red,M
+cap-02,Field Cap,0090,13.00,USD,Sample Textiles,Lightweight cap.,https://images.example.com/field-cap.jpg,,Black,One size
+sock-03,Camp Sock,0019,8.00,USD,Sample Textiles,Merino blend.,,,Green,S
+sock-03,,0020,8.00,USD,,,,,Black,
+tote-04,Canvas Tote,STK-02,11.40,USD,Sample Textiles,Canvas tote.,,,Tan,One size
