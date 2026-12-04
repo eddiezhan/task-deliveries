@@ -13,3 +13,5 @@ The ZIP includes a standalone `index.html`, the license and deployment instructi
 [Buy the 90-day hosting license for 125 USDC on Base](https://payaion.com/d/iW4i13oLfSCZ)
 
 The checkout displays its download deadline of December 18, 2026 at 13:43 UTC. Save the ZIP and payment receipt after purchase.
+
+[Order through Taskmarket for 125 OUSD on Tempo](https://taskmarket.dev/tasks/new?chain=4217&invite=0x0a9927a3a56db060c67b6525abf202b4de97d145&service=dfced5b8-e44f-4937-9b1b-6639b697a634). The publisher ZIP is delivered within 24 hours of the hire. The 90-day term starts when the order payment is released.
