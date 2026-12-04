@@ -16,4 +16,6 @@ Six supplier rows describe four products. The converter exports two draft produc
 
 [Supplier CSV](supplier.csv) · [Column mapping](mapping.json) · [Catalog used for collision checks](catalog.csv) · [Draft product CSV](supplier-shopify-drafts.csv) · [Full review file](supplier-review.json)
 
+For **$18**, I can prepare the import for you within one day. Send one supplier CSV with up to 100 rows, your store currency, and a catalog export with existing handles and SKUs. You receive the draft import, a reusable column mapping, and a report showing which rows need your review. [Order the conversion on Taskmarket](https://taskmarket.dev/tasks/new?chain=4217&invite=0x0a9927a3a56db060c67b6525abf202b4de97d145&service=d1e9ff53-2b90-419a-9117-89b9bdc8321e)
+
 The download contains both version 1.0.0 packages with usage instructions, scripts and examples. They run locally. The payout checker covers a single store and business entity in USD using Shopify Payments.
