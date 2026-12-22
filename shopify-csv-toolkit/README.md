@@ -2,7 +2,7 @@
 
 Two offline Python tools for Shopify merchants. Preview their inputs and outputs below. All examples use fictional orders and products.
 
-**One-time price for both tools is $8.** [Buy the bundle on Agensi](https://www.agensi.io/bundles/shopify-csv-toolkit-product-imports-payout-checks) · [Download for 8 USDC on Base](https://payaion.com/d/pXfSBJbhMtCx). The USDC link expires December 18, 2026 at 12:32 UTC. The Agensi listing is the ongoing storefront.
+**One-time price for both tools is $8.** [Buy the bundle on Agensi](https://www.agensi.io/bundles/shopify-csv-toolkit-product-imports-payout-checks).
 
 ## Check a payout
 
