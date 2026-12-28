@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 232" role="img" aria-labelledby="title desc">
+<title id="title">潮汐地图教学图</title><desc id="desc">符号 S 出发 A B 信标 E 回港，高潮桥 H 在潮高时可行，低潮桥 L 在潮低时可行。移动或者等待翻转潮位。</desc>
+<rect width="860" height="232" rx="18" fill="#143c48"/>
+<g font-family="sans-serif" fill="#e9efdf" font-size="15"><text x="24" y="35" font-size="22" font-weight="700">地图手册 / CHART KEY</text><text x="24" y="62" fill="#9eb9b8">每次成功移动 / 等待都会改变潮位。</text>
+<g transform="translate(25 88)">
+<rect width="65" height="65" rx="9" fill="#a9b99b"/><text x="32" y="43" text-anchor="middle" fill="#173744" font-size="29" font-weight="700">S</text><text x="32" y="87" text-anchor="middle">出发</text>
+</g><g transform="translate(125 88)"><rect width="65" height="65" rx="9" fill="#a9b99b"/><path d="M32 8L10 25h44z" fill="#efcd78"/><rect x="22" y="26" width="20" height="28" rx="3" fill="#efcd78"/><text x="32" y="45" text-anchor="middle" fill="#173744" font-weight="700">A</text><text x="32" y="87" text-anchor="middle">信标 A/B</text></g>
+<g transform="translate(225 88)"><rect width="65" height="65" rx="9" fill="#a9b99b"/><path d="M10 24L32 9l23 15h-8v30H18V24z" fill="#337d75"/><text x="32" y="47" text-anchor="middle">E</text><text x="32" y="87" text-anchor="middle">回港</text></g>
+<g transform="translate(325 88)"><rect width="65" height="65" rx="9" fill="#594536"/><path d="M8 18L57 10M8 34L57 26M8 50L57 42" stroke="#e6a965" stroke-width="4"/><rect x="18" y="18" width="29" height="29" rx="4" fill="#133744"/><text x="33" y="39" text-anchor="middle" fill="#efcd78" font-size="22">H</text><text x="32" y="87" text-anchor="middle">高潮桥</text></g>
+<g transform="translate(425 88)"><rect width="65" height="65" rx="9" fill="#214f5c"/><path d="M9 15H56M9 31H56M9 47H56" stroke="#84d8d3" stroke-width="4"/><rect x="18" y="18" width="29" height="29" rx="4" fill="#133744"/><text x="33" y="39" text-anchor="middle" fill="#84d8d3" font-size="22">L</text><text x="32" y="87" text-anchor="middle">低潮桥</text></g>
+<g transform="translate(540 85)"><rect width="296" height="105" rx="12" fill="#0c2e37" stroke="#52717b"/><text x="16" y="25" fill="#84d8d3" font-weight="700">低潮：L 可进，H 不可进</text><text x="16" y="52" fill="#efcd78" font-weight="700">高潮：H 可进，L 不可进</text><text x="16" y="80" font-size="13">等一拍 ⇄ 下一潮位（不是免费动作）</text></g></g></svg>

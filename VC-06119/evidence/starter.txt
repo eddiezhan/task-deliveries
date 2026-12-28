@@ -1,0 +1,48 @@
+v22.22.0
+11.19.1
+
+added 19 packages in 1s
+npm warn install-scripts 3 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts   fsevents@2.3.2 (install: (install scripts present))
+npm warn install-scripts   fsevents@2.3.3 (install: (install scripts present))
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> tide-lantern@1.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: starter material integrity, not game acceptance
+ok 1 - starter material integrity, not game acceptance
+  ---
+  duration_ms: 0.960417
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 36.156542
+
+> tide-lantern@1.0.0 build
+> vite build
+
+vite v6.3.5 building for production...
+transforming...
+✓ 10 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     1.11 kB │ gzip:   0.71 kB
+dist/assets/index-Bx04eFhS.css      0.70 kB │ gzip:   0.43 kB
+dist/assets/index-woLBv15w.js   1,484.85 kB │ gzip: 341.61 kB
+✓ built in 1.70s
+
+> tide-lantern@1.0.0 test:e2e
+> node tests/browser.mjs
+
+PASS starter Phaser canvas, input contract and intentional TODO

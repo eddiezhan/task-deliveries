@@ -1,0 +1,85 @@
+v22.22.0
+11.19.1
+
+added 19 packages in 1s
+npm warn install-scripts 3 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts   fsevents@2.3.2 (install: (install scripts present))
+npm warn install-scripts   fsevents@2.3.3 (install: (install scripts present))
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> tide-lantern@1.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: R1: exact bid map, 19 moves; no-wait impossible; low bridge open makes 18
+ok 1 - R1: exact bid map, 19 moves; no-wait impossible; low bridge open makes 18
+  ---
+  duration_ms: 1.885541
+  type: 'test'
+  ...
+# Subtest: R2: moves flip pre-action tide, wait flips position unchanged, rejects walls twice
+ok 2 - R2: moves flip pre-action tide, wait flips position unchanged, rejects walls twice
+  ---
+  duration_ms: 0.145625
+  type: 'test'
+  ...
+# Subtest: R2: high bridge opens before action only; wait on high bridge allowed
+ok 3 - R2: high bridge opens before action only; wait on high bridge allowed
+  ---
+  duration_ms: 0.047167
+  type: 'test'
+  ...
+# Subtest: R3: missing either beacon denies port without step; both permits
+ok 4 - R3: missing either beacon denies port without step; both permits
+  ---
+  duration_ms: 0.044917
+  type: 'test'
+  ...
+# Subtest: R4: undo exact full snapshot; reset no prior residue; no undo for invalid
+ok 5 - R4: undo exact full snapshot; reset no prior residue; no undo for invalid
+  ---
+  duration_ms: 0.145375
+  type: 'test'
+  ...
+# Subtest: R5: each level wins, progression cannot skip; stats sum, current retry retains prior
+ok 6 - R5: each level wins, progression cannot skip; stats sum, current retry retains prior
+  ---
+  duration_ms: 0.937791
+  type: 'test'
+  ...
+# Subtest: R6: third stage cannot bypass either bridge type; waiting required
+ok 7 - R6: third stage cannot bypass either bridge type; waiting required
+  ---
+  duration_ms: 0.554709
+  type: 'test'
+  ...
+# Subtest: map validation and invalid actions
+ok 8 - map validation and invalid actions
+  ---
+  duration_ms: 0.098125
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 38.86275
+
+> tide-lantern@1.0.0 build
+> vite build
+
+vite v6.3.5 building for production...
+transforming...
+✓ 10 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     3.71 kB │ gzip:   1.76 kB
+dist/assets/index-WDeU1JBS.css      9.43 kB │ gzip:   2.87 kB
+dist/assets/index-BxZxCmPq.js   1,493.60 kB │ gzip: 345.04 kB
+✓ built in 1.72s

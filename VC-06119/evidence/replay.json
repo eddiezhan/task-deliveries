@@ -1,0 +1,515 @@
+[
+  {
+    "level": 1,
+    "path": "RRRRRRDDLLDDR",
+    "steps": [
+      {
+        "action": "START",
+        "x": 1,
+        "y": 1,
+        "tide": 0,
+        "mask": 0,
+        "steps": 0,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 2,
+        "y": 1,
+        "tide": 1,
+        "mask": 0,
+        "steps": 1,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 3,
+        "y": 1,
+        "tide": 0,
+        "mask": 0,
+        "steps": 2,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 4,
+        "y": 1,
+        "tide": 1,
+        "mask": 1,
+        "steps": 3,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 5,
+        "y": 1,
+        "tide": 0,
+        "mask": 1,
+        "steps": 4,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 6,
+        "y": 1,
+        "tide": 1,
+        "mask": 1,
+        "steps": 5,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 7,
+        "y": 1,
+        "tide": 0,
+        "mask": 1,
+        "steps": 6,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 7,
+        "y": 2,
+        "tide": 1,
+        "mask": 1,
+        "steps": 7,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 7,
+        "y": 3,
+        "tide": 0,
+        "mask": 1,
+        "steps": 8,
+        "won": false
+      },
+      {
+        "action": "L",
+        "x": 6,
+        "y": 3,
+        "tide": 1,
+        "mask": 1,
+        "steps": 9,
+        "won": false
+      },
+      {
+        "action": "L",
+        "x": 5,
+        "y": 3,
+        "tide": 0,
+        "mask": 3,
+        "steps": 10,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 5,
+        "y": 4,
+        "tide": 1,
+        "mask": 3,
+        "steps": 11,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 5,
+        "y": 5,
+        "tide": 0,
+        "mask": 3,
+        "steps": 12,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 6,
+        "y": 5,
+        "tide": 1,
+        "mask": 3,
+        "steps": 13,
+        "won": true
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "path": "RDDLRRD.RRURRLLUURR",
+    "steps": [
+      {
+        "action": "START",
+        "x": 1,
+        "y": 1,
+        "tide": 0,
+        "mask": 0,
+        "steps": 0,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 2,
+        "y": 1,
+        "tide": 1,
+        "mask": 0,
+        "steps": 1,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 2,
+        "y": 2,
+        "tide": 0,
+        "mask": 0,
+        "steps": 2,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 2,
+        "y": 3,
+        "tide": 1,
+        "mask": 0,
+        "steps": 3,
+        "won": false
+      },
+      {
+        "action": "L",
+        "x": 1,
+        "y": 3,
+        "tide": 0,
+        "mask": 1,
+        "steps": 4,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 2,
+        "y": 3,
+        "tide": 1,
+        "mask": 1,
+        "steps": 5,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 3,
+        "y": 3,
+        "tide": 0,
+        "mask": 1,
+        "steps": 6,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 3,
+        "y": 4,
+        "tide": 1,
+        "mask": 1,
+        "steps": 7,
+        "won": false
+      },
+      {
+        "action": ".",
+        "x": 3,
+        "y": 4,
+        "tide": 0,
+        "mask": 1,
+        "steps": 8,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 4,
+        "y": 4,
+        "tide": 1,
+        "mask": 1,
+        "steps": 9,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 5,
+        "y": 4,
+        "tide": 0,
+        "mask": 1,
+        "steps": 10,
+        "won": false
+      },
+      {
+        "action": "U",
+        "x": 5,
+        "y": 3,
+        "tide": 1,
+        "mask": 1,
+        "steps": 11,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 6,
+        "y": 3,
+        "tide": 0,
+        "mask": 1,
+        "steps": 12,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 7,
+        "y": 3,
+        "tide": 1,
+        "mask": 3,
+        "steps": 13,
+        "won": false
+      },
+      {
+        "action": "L",
+        "x": 6,
+        "y": 3,
+        "tide": 0,
+        "mask": 3,
+        "steps": 14,
+        "won": false
+      },
+      {
+        "action": "L",
+        "x": 5,
+        "y": 3,
+        "tide": 1,
+        "mask": 3,
+        "steps": 15,
+        "won": false
+      },
+      {
+        "action": "U",
+        "x": 5,
+        "y": 2,
+        "tide": 0,
+        "mask": 3,
+        "steps": 16,
+        "won": false
+      },
+      {
+        "action": "U",
+        "x": 5,
+        "y": 1,
+        "tide": 1,
+        "mask": 3,
+        "steps": 17,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 6,
+        "y": 1,
+        "tide": 0,
+        "mask": 3,
+        "steps": 18,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 7,
+        "y": 1,
+        "tide": 1,
+        "mask": 3,
+        "steps": 19,
+        "won": true
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "path": "DDDRR.RR.DDRRURRUUUU",
+    "steps": [
+      {
+        "action": "START",
+        "x": 1,
+        "y": 1,
+        "tide": 0,
+        "mask": 0,
+        "steps": 0,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 1,
+        "y": 2,
+        "tide": 1,
+        "mask": 0,
+        "steps": 1,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 1,
+        "y": 3,
+        "tide": 0,
+        "mask": 1,
+        "steps": 2,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 1,
+        "y": 4,
+        "tide": 1,
+        "mask": 1,
+        "steps": 3,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 2,
+        "y": 4,
+        "tide": 0,
+        "mask": 1,
+        "steps": 4,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 3,
+        "y": 4,
+        "tide": 1,
+        "mask": 1,
+        "steps": 5,
+        "won": false
+      },
+      {
+        "action": ".",
+        "x": 3,
+        "y": 4,
+        "tide": 0,
+        "mask": 1,
+        "steps": 6,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 4,
+        "y": 4,
+        "tide": 1,
+        "mask": 1,
+        "steps": 7,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 5,
+        "y": 4,
+        "tide": 0,
+        "mask": 1,
+        "steps": 8,
+        "won": false
+      },
+      {
+        "action": ".",
+        "x": 5,
+        "y": 4,
+        "tide": 1,
+        "mask": 1,
+        "steps": 9,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 5,
+        "y": 5,
+        "tide": 0,
+        "mask": 1,
+        "steps": 10,
+        "won": false
+      },
+      {
+        "action": "D",
+        "x": 5,
+        "y": 6,
+        "tide": 1,
+        "mask": 1,
+        "steps": 11,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 6,
+        "y": 6,
+        "tide": 0,
+        "mask": 1,
+        "steps": 12,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 7,
+        "y": 6,
+        "tide": 1,
+        "mask": 1,
+        "steps": 13,
+        "won": false
+      },
+      {
+        "action": "U",
+        "x": 7,
+        "y": 5,
+        "tide": 0,
+        "mask": 3,
+        "steps": 14,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 8,
+        "y": 5,
+        "tide": 1,
+        "mask": 3,
+        "steps": 15,
+        "won": false
+      },
+      {
+        "action": "R",
+        "x": 9,
+        "y": 5,
+        "tide": 0,
+        "mask": 3,
+        "steps": 16,
+        "won": false
+      },
+      {
+        "action": "U",
+        "x": 9,
+        "y": 4,
+        "tide": 1,
+        "mask": 3,
+        "steps": 17,
+        "won": false
+      },
+      {
+        "action": "U",
+        "x": 9,
+        "y": 3,
+        "tide": 0,
+        "mask": 3,
+        "steps": 18,
+        "won": false
+      },
+      {
+        "action": "U",
+        "x": 9,
+        "y": 2,
+        "tide": 1,
+        "mask": 3,
+        "steps": 19,
+        "won": false
+      },
+      {
+        "action": "U",
+        "x": 9,
+        "y": 1,
+        "tide": 0,
+        "mask": 3,
+        "steps": 20,
+        "won": true
+      }
+    ]
+  }
+]

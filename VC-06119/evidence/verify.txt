@@ -1,0 +1,8 @@
+Level 1: RRRRRRDDLLDDR (13 turns), 101 explored states
+Level 2: RDDLRRD.RRURRLLUURR (19 turns), 150 explored states
+Level 2 no wait: unreachable (23 states)
+Level 2 low bridge always open: 18 turns (76 states)
+Level 3: DDDRR.RR.DDRRURRUUUU (20 turns), 158 explored states
+Level 3 L removed: unreachable (54 states)
+Level 3 H removed: unreachable (40 states)
+PASS independent Python search

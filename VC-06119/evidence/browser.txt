@@ -1,0 +1,14 @@
+
+> tide-lantern@1.0.0 test:e2e
+> node tests/browser.mjs
+
+Environment darwin arm64 v22.22.0 Chromium 159.0.8154.113
+PASS responsive canvas and controls {"width":1440,"scroll":1440,"canvas":true,"overflow":[]}
+PASS mixed pointer/keyboard Space still waits, no duplicate action
+PASS level 1 keyboard wall, beacon, undo and reset
+PASS level 2 fixed 19-turn route, consecutive blocks, wait, bridge, undo and completion
+PASS desktop three levels, exact 52-turn final and replay campaign
+PASS responsive canvas and controls {"width":390,"scroll":390,"canvas":true,"overflow":[]}
+PASS responsive canvas and controls {"width":390,"scroll":390,"canvas":true,"overflow":[]}
+PASS mobile actual touch-tap all 52 turns, wait, all transitions and final
+PASS no page errors or external requests
