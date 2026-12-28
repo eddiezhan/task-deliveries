@@ -1,0 +1,11 @@
+SHA-256: 39388414bba5ba58cc4fc1880d77a5f2e0edcc353ce67354f299384bf94554ae
+base November        net_fen=181400, raw=395000, gap=213600 | Python + SQLite agree
+base East            net_fen=116400, raw=240000, gap=123600 | Python + SQLite agree
+base West            net_fen= 65000, raw=155000, gap=90000 | Python + SQLite agree
+base December        net_fen= 45000, raw=395000, gap=350000 | Python + SQLite agree
+duplicate November   net_fen=181400, raw=475000, gap=293600 | Python + SQLite agree
+posted November      net_fen=211400, raw=395000, gap=183600 | Python + SQLite agree
+posted December      net_fen= 45000, raw=395000, gap=350000 | Python + SQLite agree
+empty January        net_fen=     0, raw=395000, gap=395000 | Python + SQLite agree
+invalid conflict rejected: conflicting event ID B01
+PASS: 8 quantitative cases + conflict rejection + original hashes

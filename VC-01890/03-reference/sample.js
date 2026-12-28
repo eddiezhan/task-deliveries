@@ -1,0 +1,2 @@
+/* Embedded exact synthetic CSV to support offline file://. */
+window.SAMPLE_CSV = "id,channel,booked_cst,state,kind,amount_fen\nA01,东店,2026-11-30T23:59:59+08:00,posted,in,120000\nA01,东店,2026-11-30T23:59:59+08:00,posted,in,120000\nA02,东店,2026-11-30T23:59:59+08:00,posted,fee,3600\nB01,西店,2026-11-29T15:00:00+08:00,posted,in,80000\nB02,西店,2026-11-30T12:00:00+08:00,posted,refund,15000\nB03,西店,2026-11-30T18:15:00+08:00,pending,in,30000\nB04,西店,2026-12-01T00:00:00+08:00,posted,in,45000\n";

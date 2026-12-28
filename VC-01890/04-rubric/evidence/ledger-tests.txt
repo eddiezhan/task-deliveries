@@ -1,0 +1,15 @@
+✔ exact bridge and by-store amounts; visible line identities (0.956166ms)
+✔ month boundary and selection; empty month (0.75375ms)
+✔ input mutations re-evaluate without code changes (0.290959ms)
+✔ reject conflicting ID; invalid date, status, amount, headers, formula input (0.431166ms)
+✔ negative totals, double refunds, pending fee do not double count (0.125041ms)
+✔ CSV quoting, commas, BOM and record IDs export (0.197875ms)
+✔ terminal supported month cannot loop or generate five-digit year (0.066125ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 74.503708

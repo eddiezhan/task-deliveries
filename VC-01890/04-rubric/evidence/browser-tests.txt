@@ -1,0 +1,11 @@
+Environment: darwin arm64 v24.22.3 Google Chrome 159.0.8154.113 Python Python 3.9.6
+PASS viewport 1440px: no horizontal overflow, visible metric/label clipping; geometry {"width":1440,"scroll":1440,"offenders":[],"clipped":[]}
+PASS base November, raw 3950 net1814 gap2136 East1164 West650
+PASS all seven clickable waterfall filters
+PASS keyboard Enter activates waterfall and focus retained
+PASS real CSV download row / ID identities [["2","A01"],["4","A02"],["5","B01"],["6","B02"]]
+PASS store clicks, month selector, empty result, reset, net card
+PASS browser CSV uploads: duplicate B01 preserves net1814; B03 posted net2114, Dec450; conflict preserves valid data; restore
+PASS viewport 390px: no horizontal overflow, visible metric/label clipping; geometry {"width":390,"scroll":390,"offenders":[],"clipped":[]}
+PASS mobile chart click and responsive detail card
+PASS no runtime exceptions or external network requests; all checks passed
